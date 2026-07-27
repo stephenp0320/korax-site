@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Korax - Remote ID intelligence for European airspace</title>
+<title>Korax — Remote ID intelligence for European airspace</title>
 <meta name="description" content="Korax is an embeddable engine that decodes, tracks and validates drone Remote ID broadcasts. Purpose-built for European airspace security and EN 4709-002 compliance." />
 <link rel="icon" type="image/png" href="favicon.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-<meta property="og:title" content="Korax - Remote ID intelligence for European airspace" />
+<meta name="theme-color" content="#0A0E14" />
+<meta property="og:title" content="Korax — Remote ID intelligence for European airspace" />
 <meta property="og:description" content="Decode, track and validate the Remote ID signals every drone in European skies must broadcast." />
 <meta property="og:type" content="website" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -40,7 +41,7 @@ body{
   overflow-x:hidden;
 }
 body::before{
-  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.35;
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.3;
   background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
   background-size:64px 64px;
   mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 20%,transparent 80%);
@@ -48,45 +49,51 @@ body::before{
 }
 .wrap{max-width:1200px;margin:0 auto;padding:0 32px;position:relative;z-index:1}
 a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
 .mono{font-family:var(--mono)}
 .kick{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber)}
 .kick .sep{color:var(--muted)}
 
 /* ---- nav ---- */
-header{position:sticky;top:0;z-index:50;background:rgba(10,14,20,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+header{position:sticky;top:0;z-index:50;background:rgba(10,14,20,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand{font-family:var(--mono);font-weight:600;letter-spacing:.32em;font-size:15px;color:var(--bone);display:flex;align-items:center;gap:11px}
 .brand-mark{height:32px;width:auto;display:block}
-.navlinks{display:flex;gap:30px;align-items:center}
+.navlinks{display:flex;gap:32px;align-items:center}
 .navlinks a{font-family:var(--mono);font-size:13px;letter-spacing:.05em;color:var(--bone-dim);transition:color .2s}
 .navlinks a:hover{color:var(--amber)}
-.navcta{border:1px solid var(--line-2);padding:8px 16px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--bone);transition:.2s}
+.navcta{border:1px solid var(--line-2);padding:9px 18px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;color:var(--bone);transition:border-color .2s,color .2s}
 .navcta:hover{border-color:var(--amber);color:var(--amber)}
 .menu-btn{display:none;background:none;border:1px solid var(--line-2);color:var(--bone);font-family:var(--mono);font-size:12px;padding:8px 12px;cursor:pointer}
 
 /* ---- buttons ---- */
 .btn{
-    position: relative;
-    z-index: 10;
-    display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;letter-spacing:.06em;padding:14px 22px;border:1px solid var(--line-2);transition:.2s;cursor:pointer}
-    .btn .arw{color:var(--amber);transition:transform .2s}
-    .btn:hover .arw{transform:translateX(4px)}
-    .btn-primary{background:var(--amber);color:#1a1204;border-color:var(--amber);font-weight:600}
-    .btn-primary .arw{color:#1a1204}
-    .btn-primary:hover{filter:brightness(1.08)}
-    .btn-ghost:hover{border-color:var(--bone-dim)}
+  position:relative;z-index:10;
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--mono);font-size:13px;letter-spacing:.06em;
+  padding:14px 24px;border:1px solid var(--line-2);
+  transition:border-color .2s,color .2s,filter .2s;cursor:pointer;
+}
+.btn .arw{color:var(--amber);transition:transform .2s}
+.btn:hover .arw{transform:translateX(4px)}
+.btn-primary{background:var(--amber);color:#1a1204;border-color:var(--amber);font-weight:600}
+.btn-primary .arw{color:#1a1204}
+.btn-primary:hover{filter:brightness(1.08)}
+.btn-ghost:hover{border-color:var(--bone-dim)}
 
 /* ---- hero ---- */
-.hero{padding:76px 0 60px;border-bottom:1px solid var(--line)}
+.hero{padding:84px 0 68px;border-bottom:1px solid var(--line)}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-h1{font-family:var(--disp);font-weight:600;font-size:56px;line-height:1.04;letter-spacing:-.02em;margin:20px 0 22px}
+h1{font-family:var(--disp);font-weight:600;font-size:54px;line-height:1.06;letter-spacing:-.02em;margin:22px 0 24px}
 h1 em{font-style:normal;color:var(--amber)}
-.lead{font-size:19px;color:var(--bone-dim);max-width:34em;margin-bottom:32px}
+.lead{font-size:19px;color:var(--bone-dim);max-width:34em;margin-bottom:34px}
 .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
-.hero-meta{margin-top:34px;display:flex;gap:26px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.04em}
+.hero-meta{margin-top:36px;display:flex;gap:26px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.04em}
 .hero-meta b{color:var(--bone);font-weight:500}
 
-/* ---- monitor panel ---- */
+/* ---- monitor panel ----
+   All heights are fixed so the panel never resizes as feed
+   entries are added or removed. */
 .monitor{border:1px solid var(--line-2);background:linear-gradient(180deg,var(--panel),var(--panel-2));position:relative}
 .monitor::before,.monitor::after{content:"";position:absolute;width:9px;height:9px;border:1px solid var(--amber);opacity:.6}
 .monitor::before{top:-1px;left:-1px;border-right:0;border-bottom:0}
@@ -97,8 +104,22 @@ h1 em{font-style:normal;color:var(--amber)}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
 .mon-body{display:grid;grid-template-columns:1fr 1fr}
 .radar-cell{border-right:1px solid var(--line);padding:14px;display:flex;align-items:center;justify-content:center}
-#radar{width:100%;height:auto;display:block}
-.readout{padding:14px 16px;font-family:var(--mono);font-size:12px;line-height:1.85;min-height:220px}
+#radar{width:100%;max-width:300px;height:auto;display:block}
+.readout{
+  padding:8px 16px;
+  height:328px;              /* fixed: matches radar cell, prevents reflow */
+  overflow:hidden;
+}
+.trk{
+  height:78px;               /* fixed row height — entries never wrap or resize */
+  padding:10px 0;
+  border-bottom:1px solid var(--line);
+  font-family:var(--mono);font-size:12px;line-height:1.85;
+  animation:trkIn .35s ease;
+}
+.trk:last-child{border-bottom:0}
+.trk .row{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@keyframes trkIn{from{opacity:0}to{opacity:1}}
 .readout .rk{color:var(--muted)}
 .readout .rv{color:var(--bone)}
 .readout .ok{color:var(--green)}
@@ -107,23 +128,23 @@ h1 em{font-style:normal;color:var(--amber)}
 .mon-foot{border-top:1px solid var(--line);padding:10px 16px;font-family:var(--mono);font-size:11px;color:var(--muted);display:flex;justify-content:space-between}
 
 /* ---- section scaffold ---- */
-section{padding:88px 0;border-bottom:1px solid var(--line);position:relative}
-.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:14px}
+section{padding:96px 0;border-bottom:1px solid var(--line);position:relative}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:16px}
 .sec-idx{font-family:var(--mono);font-size:13px;color:var(--amber)}
-h2{font-family:var(--disp);font-weight:600;font-size:36px;letter-spacing:-.015em;line-height:1.1}
-.sec-sub{font-size:18px;color:var(--bone-dim);max-width:56ch;margin-bottom:52px}
+h2{font-family:var(--disp);font-weight:600;font-size:36px;letter-spacing:-.015em;line-height:1.12}
+.sec-sub{font-size:18px;color:var(--bone-dim);max-width:58ch;margin-bottom:52px}
 
 /* ---- mandate strip ---- */
 .mandate{background:var(--ink-2)}
 .stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);margin-top:8px}
-.stat{padding:26px 24px;border-right:1px solid var(--line)}
+.stat{padding:28px 26px;border-right:1px solid var(--line)}
 .stat:last-child{border-right:0}
 .stat .n{font-family:var(--disp);font-size:34px;font-weight:600;color:var(--amber);letter-spacing:-.02em}
-.stat .l{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.04em;margin-top:8px;line-height:1.5}
+.stat .l{font-family:var(--mono);font-size:12px;color:var(--muted);letter-spacing:.04em;margin-top:10px;line-height:1.55}
 
 /* ---- pipeline ---- */
 .pipe{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:1px solid var(--line-2)}
-.stage{padding:24px 20px;border-right:1px solid var(--line);position:relative}
+.stage{padding:26px 22px;border-right:1px solid var(--line);position:relative}
 .stage:last-child{border-right:0}
 .stage .si{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.1em}
 .stage .st{font-family:var(--disp);font-size:20px;font-weight:600;margin:10px 0 8px}
@@ -135,76 +156,82 @@ h2{font-family:var(--disp);font-weight:600;font-size:36px;letter-spacing:-.015em
 
 /* ---- modules ---- */
 .mods{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.mod{border:1px solid var(--line-2);background:var(--panel-2);padding:28px 24px;transition:.25s;position:relative}
+.mod{border:1px solid var(--line-2);background:var(--panel-2);padding:30px 26px;transition:border-color .25s,transform .25s;position:relative}
 .mod:hover{border-color:var(--amber-dim);transform:translateY(-3px)}
-.mod .tag{position:absolute;top:20px;right:20px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;padding:4px 9px;border:1px solid var(--line-2);color:var(--muted);text-transform:uppercase}
+.mod .tag{position:absolute;top:22px;right:22px;font-family:var(--mono);font-size:10px;letter-spacing:.1em;padding:4px 9px;border:1px solid var(--line-2);color:var(--muted);text-transform:uppercase}
 .mod.commercial .tag{border-color:var(--amber-dim);color:var(--amber)}
 .mod .bird{font-family:var(--mono);font-size:12px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
 .mod h3{font-family:var(--disp);font-size:28px;font-weight:600;margin:8px 0 4px}
 .mod .role{font-family:var(--mono);font-size:12.5px;color:var(--amber);margin-bottom:16px}
 .mod p{font-size:14.5px;color:var(--bone-dim);line-height:1.62}
-.mod ul{list-style:none;margin-top:16px;border-top:1px solid var(--line);padding-top:16px}
+.mod ul{list-style:none;margin-top:18px;border-top:1px solid var(--line);padding-top:16px}
 .mod li{font-family:var(--mono);font-size:12px;color:var(--bone-dim);padding:5px 0;display:flex;gap:10px}
 .mod li::before{content:"▸";color:var(--amber)}
 
 /* ---- why grid ---- */
 .why{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line)}
-.wcell{padding:32px 30px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.wcell{padding:34px 32px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
 .wcell:nth-child(2n){border-right:0}
 .wcell:nth-last-child(-n+2){border-bottom:0}
 .wcell .wn{font-family:var(--mono);font-size:12px;color:var(--amber);letter-spacing:.06em}
 .wcell h4{font-family:var(--disp);font-size:21px;font-weight:600;margin:12px 0 10px}
-.wcell p{font-size:14.5px;color:var(--bone-dim);line-height:1.6}
+.wcell p{font-size:14.5px;color:var(--bone-dim);line-height:1.62}
 
 /* ---- use cases ---- */
 .uses{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.use{border:1px solid var(--line);padding:24px 22px;background:var(--ink-2)}
+.use{border:1px solid var(--line);padding:26px 24px;background:var(--ink-2)}
 .use .un{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.1em}
 .use h4{font-family:var(--disp);font-size:19px;font-weight:600;margin:10px 0 8px}
-.use p{font-size:13.5px;color:var(--bone-dim);line-height:1.55}
+.use p{font-size:13.5px;color:var(--bone-dim);line-height:1.58}
 
 /* ---- editions ---- */
 .eds{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
-.ed{border:1px solid var(--line-2);background:var(--panel-2);padding:30px 26px;display:flex;flex-direction:column}
+.ed{border:1px solid var(--line-2);background:var(--panel-2);padding:32px 28px;display:flex;flex-direction:column}
 .ed.feature{border-color:var(--amber);box-shadow:0 0 0 1px var(--amber-dim) inset}
 .ed .en{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
 .ed.feature .en{color:var(--amber)}
 .ed h3{font-family:var(--disp);font-size:26px;font-weight:600;margin:8px 0 6px}
 .ed .price{font-family:var(--mono);font-size:14px;color:var(--bone-dim);margin-bottom:18px}
 .ed .price b{color:var(--bone);font-size:22px;font-weight:600}
-.ed ul{list-style:none;flex:1;margin-bottom:22px}
-.ed li{font-size:13.5px;color:var(--bone-dim);padding:7px 0;border-bottom:1px solid var(--line);display:flex;gap:10px}
+.ed ul{list-style:none;flex:1;margin-bottom:24px}
+.ed li{font-size:13.5px;color:var(--bone-dim);padding:8px 0;border-bottom:1px solid var(--line);display:flex;gap:10px}
 .ed li::before{content:"—";color:var(--amber)}
 .ed .btn{justify-content:center;width:100%}
 
 /* ---- trust / opencore ---- */
 .trust{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.codeblk{border:1px solid var(--line-2);background:#0b1017;font-family:var(--mono);font-size:12.5px;line-height:1.85;padding:22px;overflow-x:auto}
+.codeblk{border:1px solid var(--line-2);background:#0b1017;font-family:var(--mono);font-size:12.5px;line-height:1.85;padding:24px;overflow-x:auto}
 .codeblk .c{color:var(--muted)}
 .codeblk .k{color:var(--amber)}
 .codeblk .s{color:var(--green)}
 .codeblk .n{color:#9db4d0}
 
 /* ---- CTA ---- */
-.cta{text-align:center;padding:110px 0}
+.cta{text-align:center;padding:116px 0}
 .cta h2{font-size:44px;margin-bottom:18px}
-.cta p{font-size:19px;color:var(--bone-dim);max-width:44ch;margin:0 auto 34px}
+.cta p{font-size:19px;color:var(--bone-dim);max-width:44ch;margin:0 auto 36px}
 .cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 
 /* ---- footer ---- */
-footer{padding:56px 0 40px;border-top:1px solid var(--line)}
+footer{padding:60px 0 40px;border-top:1px solid var(--line)}
 .foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;margin-bottom:40px}
 .foot-brand .brand{margin-bottom:14px}
 .foot-brand .brand-mark{height:38px}
 .foot-brand p{font-size:14px;color:var(--muted);max-width:38ch}
 .foot-col h5{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:14px}
-.foot-col a{display:block;font-size:14px;color:var(--bone-dim);padding:5px 0;transition:.2s}
+.foot-col a{display:block;font-size:14px;color:var(--bone-dim);padding:5px 0;transition:color .2s}
 .foot-col a:hover{color:var(--amber)}
 .foot-base{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:24px;font-family:var(--mono);font-size:12px;color:var(--muted);flex-wrap:wrap;gap:10px}
 
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
 
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .trk{animation:none}
+  .dot{animation:none}
+}
 @media(max-width:960px){
   .hero-grid,.trust{grid-template-columns:1fr;gap:40px}
   .pipe{grid-template-columns:1fr 1fr}
@@ -227,7 +254,6 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
 </style>
 </head>
 <body>
-
 <header>
   <nav class="wrap">
     <a class="brand" href="#top"><img class="brand-mark" src="korax-mark.png" alt="Korax Systems" /> KORAX</a>
@@ -238,7 +264,7 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
       <a href="#editions">Editions</a>
       <a href="#contact" class="navcta">Request access →</a>
     </div>
-    <button class="menu-btn" id="menuBtn">MENU</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">MENU</button>
   </nav>
 </header>
 
@@ -248,7 +274,7 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
     <div>
       <div class="kick">Airspace awareness <span class="sep">/</span> Remote ID <span class="sep">/</span> EU</div>
       <h1>See every drone.<br><em>Trust every broadcast.</em></h1>
-      <p class="lead">Korax is an embeddable engine that decodes, tracks, and validates the Remote ID signals every drone in European skies is now required to broadcast - turning raw radio into airspace you can act on.</p>
+      <p class="lead">Korax is an embeddable engine that decodes, tracks and validates the Remote ID signals every drone in European airspace is required to broadcast — converting raw radio into airspace intelligence you can act on.</p>
       <div class="hero-cta">
         <a href="#contact" class="btn btn-primary">Request commercial access <span class="arw">→</span></a>
         <a href="#system" class="btn btn-ghost">How it works <span class="arw">→</span></a>
@@ -260,15 +286,14 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
         <span>Built in <b>Ireland</b></span>
       </div>
     </div>
-
     <!-- live monitor -->
-    <div class="monitor">
+    <div class="monitor" aria-hidden="true">
       <div class="mon-head">
         <span>KORAX · AIRSPACE MONITOR</span>
         <span class="live"><span class="dot"></span> LIVE FEED</span>
       </div>
       <div class="mon-body">
-        <div class="radar-cell"><canvas id="radar" width="300" height="300" aria-hidden="true"></canvas></div>
+        <div class="radar-cell"><canvas id="radar" width="300" height="300"></canvas></div>
         <div class="readout" id="readout"></div>
       </div>
       <div class="mon-foot"><span id="foot-l">tracks: 0</span><span>ndjson · unix socket</span></div>
@@ -280,12 +305,12 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
 <section id="mandate" class="mandate">
   <div class="wrap">
     <div class="sec-head"><span class="sec-idx">§01</span><h2>The mandate is already law</h2></div>
-    <p class="sec-sub">Since January 2024, EU Regulation 2019/945 and standard EN 4709-002 require drones to broadcast their identity and position over Bluetooth and Wi-Fi. Every operator must transmit. The open question is no longer <em>if</em> drones announce themselves - it's whether anyone on the ground can read and trust what they say.</p>
+    <p class="sec-sub">Since January 2024, EU Regulation 2019/945 and standard EN 4709-002 have required drones to broadcast their identity and position over Bluetooth and Wi-Fi. Every operator must transmit. The open question is no longer whether drones announce themselves — it is whether anyone on the ground can read, and trust, what they say.</p>
     <div class="stat-row reveal">
       <div class="stat"><div class="n">2024</div><div class="l">Direct Remote ID mandatory across the EU under EN 4709-002</div></div>
-      <div class="stat"><div class="n">25 B</div><div class="l">Bytes per ODID message - bit-packed, little-endian, on the air ~1&nbsp;Hz</div></div>
+      <div class="stat"><div class="n">25 B</div><div class="l">Bytes per ODID message — bit-packed, little-endian, transmitted at ~1&nbsp;Hz</div></div>
       <div class="stat"><div class="n">3</div><div class="l">Broadcast media: BLE legacy, Bluetooth 5 long-range, Wi-Fi NAN/Beacon</div></div>
-      <div class="stat"><div class="n">0</div><div class="l">Trust in a broadcast until something validates it - that's the gap Korax fills</div></div>
+      <div class="stat"><div class="n">0</div><div class="l">Verification applied to an unvalidated broadcast — the gap Korax closes</div></div>
     </div>
   </div>
 </section>
@@ -293,10 +318,10 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
 <!-- SYSTEM / PIPELINE -->
 <section id="system">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-idx">§02</span><h2>From radio noise to a verdict</h2></div>
-    <p class="sec-sub">Korax is a single, deterministic pipeline. Bytes come off the air, and a structured, validated track comes out the other side - ready for your map, your alerting, or your evidence log.</p>
+    <div class="sec-head"><span class="sec-idx">§02</span><h2>From raw signal to validated track</h2></div>
+    <p class="sec-sub">Korax is a single, deterministic pipeline. Bytes come off the air; a structured, validated track comes out the other side — ready for your map, your alerting, or your evidence log.</p>
     <div class="pipe reveal">
-      <div class="stage"><div class="si">SOURCE</div><div class="st">Capture</div><div class="sd">Pull Remote ID frames off BLE or Wi-Fi at the edge.</div><span class="arrow">→</span></div>
+      <div class="stage"><div class="si">SOURCE</div><div class="st">Capture</div><div class="sd">Receive Remote ID frames over BLE or Wi-Fi at the edge.</div><span class="arrow">→</span></div>
       <div class="stage"><div class="si">RAVEN</div><div class="st">Decode</div><div class="sd">Parse the ODID wire format into typed, meaningful fields.</div><span class="arrow">→</span></div>
       <div class="stage"><div class="si">ROOK</div><div class="st">Track</div><div class="sd">Fuse messages into a live table of every drone in range.</div><span class="arrow">→</span></div>
       <div class="stage"><div class="si">MAGPIE</div><div class="st">Validate</div><div class="sd">Apply compliance and plausibility rules to each track.</div><span class="arrow">→</span></div>
@@ -309,22 +334,22 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
 <!-- MODULES -->
 <section id="modules">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-idx">§03</span><h2>Three birds, one flight path</h2></div>
-    <p class="sec-sub">Korax is built as three focused modules named for corvids - the birds that watch the sky. The decoder and tracker are open source. The validation engine is where the commercial value lives.</p>
+    <div class="sec-head"><span class="sec-idx">§03</span><h2>Three modules, one pipeline</h2></div>
+    <p class="sec-sub">Korax is organised into three focused modules, each named for a corvid — the birds that watch the sky. The decoder and tracker are open source. The validation engine is the commercial core.</p>
     <div class="mods">
       <div class="mod reveal"><span class="tag">Open · Apache-2.0</span>
         <div class="bird">Raven</div><h3>Decode</h3><div class="role">bytes → meaning</div>
-        <p>A rigorous, dependency-free decoder for the full ASTM F3411 / Open Drone ID message set. Little-endian, bit-packed, spec-accurate - with reserved-bit detection built in.</p>
+        <p>A rigorous, dependency-free decoder for the complete ASTM F3411 / Open Drone ID message set. Little-endian, bit-packed and spec-accurate, with reserved-bit detection built in.</p>
         <ul><li>Every ODID message type</li><li>Message Pack containers</li><li>Zero dynamic allocation</li></ul>
       </div>
       <div class="mod reveal"><span class="tag">Open · Apache-2.0</span>
         <div class="bird">Rook</div><h3>Track</h3><div class="role">meaning → memory</div>
-        <p>A fixed-size track table that fuses a stream of fragments into one coherent picture per drone, over time - first seen, last seen, trajectory, and every field it has declared.</p>
+        <p>A fixed-size track table that fuses a stream of message fragments into one coherent picture per drone over time — first seen, last seen, trajectory, and every field it has declared.</p>
         <ul><li>Deterministic, bounded memory</li><li>Trajectory &amp; expiry</li><li>Embeddable on any SBC</li></ul>
       </div>
       <div class="mod commercial reveal"><span class="tag">Commercial</span>
         <div class="bird">Magpie</div><h3>Validate</h3><div class="role">memory → verdict</div>
-        <p>The judgment layer. A deterministic rule engine that decides whether a broadcast is complete, in-spec, and plausible - returning stable, auditable rule IDs you can build compliance and alerting on.</p>
+        <p>The judgment layer. A deterministic rule engine that decides whether a broadcast is complete, in-spec and plausible — returning stable, auditable rule identifiers you can build compliance and alerting on.</p>
         <ul><li>Compliance &amp; plausibility rules</li><li>Stable, auditable verdicts</li><li>Configurable thresholds</li></ul>
       </div>
     </div>
@@ -335,12 +360,12 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
 <section id="why">
   <div class="wrap">
     <div class="sec-head"><span class="sec-idx">§04</span><h2>Why teams choose Korax</h2></div>
-    <p class="sec-sub">Anyone can print a decoded packet. Very little exists to tell you whether that packet can be <em>trusted</em> - and nothing that is European-first, embeddable, and auditable at once.</p>
+    <p class="sec-sub">Many tools can print a decoded packet. Very few can tell you whether that packet should be trusted — and none are European-first, embeddable and auditable at once.</p>
     <div class="why reveal">
       <div class="wcell"><div class="wn">01</div><h4>Validation, not just decoding</h4><p>The market is full of viewers. Korax is built around the harder, commercially valuable question: is this broadcast lawful, complete and believable? That verdict is the product.</p></div>
-      <div class="wcell"><div class="wn">02</div><h4>Deterministic &amp; auditable</h4><p>Every rule has a stable identifier. The same input always yields the same verdict - the property you need when a decision has to hold up in an incident report or a courtroom.</p></div>
-      <div class="wcell"><div class="wn">03</div><h4>Built to embed at the edge</h4><p>Portable C with no runtime dependencies and no heap allocation in the core. It runs on a sensor, a Raspberry Pi, or inside your own product - not just a cloud you have to pay for.</p></div>
-      <div class="wcell"><div class="wn">04</div><h4>European-first, open-core</h4><p>Designed around EU regulation and EN 4709-002 from the start, with an Apache-2.0 core you can inspect and adopt with zero procurement friction. Trust is earned in the open.</p></div>
+      <div class="wcell"><div class="wn">02</div><h4>Deterministic &amp; auditable</h4><p>Every rule carries a stable identifier, and the same input always yields the same verdict — the property you need when a decision has to hold up in an incident report or a courtroom.</p></div>
+      <div class="wcell"><div class="wn">03</div><h4>Built to embed at the edge</h4><p>Portable C with no runtime dependencies and no heap allocation in the core. It runs on a sensor, a single-board computer, or inside your own product — not only in a cloud you have to pay for.</p></div>
+      <div class="wcell"><div class="wn">04</div><h4>European-first, open-core</h4><p>Designed around EU regulation and EN 4709-002 from the start, with an Apache-2.0 core you can inspect and adopt with zero procurement friction.</p></div>
     </div>
   </div>
 </section>
@@ -348,15 +373,15 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
 <!-- USE CASES -->
 <section id="uses">
   <div class="wrap">
-    <div class="sec-head"><span class="sec-idx">§05</span><h2>Where it earns its keep</h2></div>
-    <p class="sec-sub">Wherever the sky is sensitive and the law now expects drones to identify themselves, someone needs to actually read and trust those signals.</p>
+    <div class="sec-head"><span class="sec-idx">§05</span><h2>Built for sensitive airspace</h2></div>
+    <p class="sec-sub">Wherever the sky is sensitive and the law now expects drones to identify themselves, someone needs to actually read — and trust — those signals.</p>
     <div class="uses">
-      <div class="use reveal"><div class="un">SECTOR / 01</div><h4>Airports &amp; critical infrastructure</h4><p>Distinguish a compliant survey drone from an unidentified intruder near a runway, substation, or port - in real time, at the perimeter.</p></div>
-      <div class="use reveal"><div class="un">SECTOR / 02</div><h4>Counter-UAS integrators</h4><p>A clean, embeddable Remote ID layer to drop into detection systems - decode and validation done, so you build the response.</p></div>
-      <div class="use reveal"><div class="un">SECTOR / 03</div><h4>Law enforcement &amp; corrections</h4><p>Turn broadcasts into structured, timestamped, auditable records - usable for situational awareness and as evidence.</p></div>
-      <div class="use reveal"><div class="un">SECTOR / 04</div><h4>Sensor &amp; hardware OEMs</h4><p>Ship Remote ID awareness in your device without writing an ODID stack. License the engine, keep your margins.</p></div>
-      <div class="use reveal"><div class="un">SECTOR / 05</div><h4>Events &amp; public safety</h4><p>Temporary airspace watch for stadiums, gatherings and VIP movements - deployable on hardware you already carry.</p></div>
-      <div class="use reveal"><div class="un">SECTOR / 06</div><h4>Regulators &amp; researchers</h4><p>An open, spec-accurate reference for what's actually on the air - free to study, extend, and verify against.</p></div>
+      <div class="use reveal"><div class="un">SECTOR / 01</div><h4>Airports &amp; critical infrastructure</h4><p>Distinguish a compliant survey drone from an unidentified intruder near a runway, substation or port — in real time, at the perimeter.</p></div>
+      <div class="use reveal"><div class="un">SECTOR / 02</div><h4>Counter-UAS integrators</h4><p>A clean, embeddable Remote ID layer for detection systems — decoding and validation handled, so you can focus on the response.</p></div>
+      <div class="use reveal"><div class="un">SECTOR / 03</div><h4>Law enforcement &amp; corrections</h4><p>Turn broadcasts into structured, timestamped, auditable records — usable for situational awareness and as evidence.</p></div>
+      <div class="use reveal"><div class="un">SECTOR / 04</div><h4>Sensor &amp; hardware OEMs</h4><p>Ship Remote ID awareness in your device without writing an ODID stack. License the engine and focus on your product.</p></div>
+      <div class="use reveal"><div class="un">SECTOR / 05</div><h4>Events &amp; public safety</h4><p>Temporary airspace monitoring for stadiums, public gatherings and VIP movements — deployable on hardware you already carry.</p></div>
+      <div class="use reveal"><div class="un">SECTOR / 06</div><h4>Regulators &amp; researchers</h4><p>An open, spec-accurate reference for what is actually on the air — free to study, extend and verify against.</p></div>
     </div>
   </div>
 </section>
@@ -365,11 +390,11 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
 <section id="editions">
   <div class="wrap">
     <div class="sec-head"><span class="sec-idx">§06</span><h2>Open core, commercial edge</h2></div>
-    <p class="sec-sub">The decoder and tracker are free and open - adopt them today. The validation engine, support, and integration are how Korax sustains itself.</p>
+    <p class="sec-sub">The decoder and tracker are free and open — adopt them today. The validation engine, support and integration are how Korax sustains itself.</p>
     <div class="eds">
       <div class="ed reveal"><div class="en">Open</div><h3>Korax Open</h3><div class="price"><b>Free</b> · Apache-2.0</div>
-        <ul><li>Raven decoder - full ODID set</li><li>Rook track table</li><li>Replay tooling &amp; examples</li><li>Community support</li></ul>
-        <a href="https://github.com/stephenp0320/KORAX-SYSTEMS" target="_blank" class="btn btn-ghost">View the source <span class="arw">→</span></a>
+        <ul><li>Raven decoder — full ODID set</li><li>Rook track table</li><li>Replay tooling &amp; examples</li><li>Community support</li></ul>
+        <a href="https://github.com/stephenp0320/KORAX-SYSTEMS" target="_blank" rel="noopener" class="btn btn-ghost">View the source <span class="arw">→</span></a>
       </div>
       <div class="ed feature reveal"><div class="en">Commercial</div><h3>Korax Commercial</h3><div class="price"><b>Licensed</b> · per deployment</div>
         <ul><li>Everything in Open</li><li>Magpie validation engine</li><li>Compliance rule set + updates</li><li>Commercial license &amp; priority support</li></ul>
@@ -388,11 +413,11 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
   <div class="wrap trust">
     <div>
       <div class="sec-head"><span class="sec-idx">§07</span><h2>Trust you can read</h2></div>
-      <p class="sec-sub" style="margin-bottom:24px">Airspace security decisions shouldn't rest on a black box. Korax's core is open, its output is plain structured data, and every verdict is a stable rule you can point to. What you see is what flew.</p>
+      <p class="sec-sub" style="margin-bottom:24px">Airspace security decisions should not rest on a black box. Korax's core is open, its output is plain structured data, and every verdict traces to a stable rule you can point to.</p>
       <div class="hero-meta" style="margin-top:0">
         <span><b>Open</b> decoder, inspectable</span>
         <span><b>Deterministic</b> verdicts</span>
-        <span><b>NDJSON</b> - integrate anything</span>
+        <span><b>NDJSON</b> — integrate anything</span>
       </div>
     </div>
     <div class="codeblk reveal">
@@ -414,7 +439,7 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
   <div class="wrap">
     <div class="kick" style="margin-bottom:20px">Get in touch</div>
     <h2>Bring trusted airspace<br>awareness to your product.</h2>
-    <p>Whether you're securing a perimeter or shipping a sensor, let's talk about how Korax fits.</p>
+    <p>Whether you are securing a perimeter or shipping a sensor, we can help you evaluate where Korax fits.</p>
     <div class="cta-btns">
       <a href="mailto:hello@korax.systems" class="btn btn-primary">hello@korax.systems <span class="arw">→</span></a>
       <a href="#system" class="btn btn-ghost">Read the technical overview <span class="arw">→</span></a>
@@ -428,7 +453,7 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
     <div class="foot-grid">
       <div class="foot-brand">
         <div class="brand"><img class="brand-mark" src="korax-mark.png" alt="Korax Systems" /> KORAX</div>
-        <p>Remote ID intelligence for European airspace. Decode, track and validate - built to embed, open at the core.</p>
+        <p>Remote ID intelligence for European airspace. Decode, track and validate — built to embed, open at the core.</p>
       </div>
       <div class="foot-col">
         <h5>Product</h5>
@@ -453,16 +478,19 @@ footer{padding:56px 0 40px;border-top:1px solid var(--line)}
 </footer>
 
 <script>
+/* scroll reveal */
 const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
+/* mobile menu */
 document.getElementById('menuBtn').addEventListener('click',()=>{
   const l=document.querySelector('.navlinks');
   const open=l.style.display==='flex';
   l.style.display=open?'':'flex';
-  if(!open){l.style.position='absolute';l.style.flexDirection='column';l.style.top='66px';l.style.right='20px';l.style.background='var(--panel)';l.style.border='1px solid var(--line-2)';l.style.padding='16px 22px';l.style.gap='14px';}
+  if(!open){l.style.position='absolute';l.style.flexDirection='column';l.style.top='68px';l.style.right='20px';l.style.background='var(--panel)';l.style.border='1px solid var(--line-2)';l.style.padding='16px 22px';l.style.gap='14px';}
 });
 
+/* radar */
 const cv=document.getElementById('radar'),cx=cv.getContext('2d');
 const W=cv.width,H=cv.height,CXp=W/2,CYp=H/2,R=W/2-10;
 const blips=[
@@ -491,6 +519,7 @@ function radar(){
 }
 radar();
 
+/* readout feed — fixed-height rows, pre-filled, so the panel never shifts */
 const feed=[
   {id:'1596F3F0C2',op:'IRL-OP-2231',st:'AIRBORNE',ok:true,f:'0x00'},
   {id:'DR-88A4-KX',op:'—',st:'AIRBORNE',ok:false,f:'0x02',note:'no location in grace'},
@@ -499,22 +528,29 @@ const feed=[
   {id:'C2D9-XX-01',op:'—',st:'AIRBORNE',ok:false,f:'0x10',note:'implausible jump'}
 ];
 const ro=document.getElementById('readout'),fl=document.getElementById('foot-l');
+const MAX_ROWS=4;
 let fi=0;
-function pushTrack(){
-  const d=feed[fi%feed.length];fi++;
+function makeTrack(d,animate){
   const line=document.createElement('div');
+  line.className='trk';
+  if(!animate)line.style.animation='none';
   line.innerHTML=
-    '<span class="rk">uas_id </span><span class="rv">'+d.id+'</span>  '+
-    '<span class="rk">op </span><span class="rv">'+d.op+'</span><br>'+
-    '<span class="rk">status </span><span class="amb">'+d.st+'</span>  '+
+    '<div class="row"><span class="rk">uas_id </span><span class="rv">'+d.id+'</span>  '+
+    '<span class="rk">op </span><span class="rv">'+d.op+'</span></div>'+
+    '<div class="row"><span class="rk">status </span><span class="amb">'+d.st+'</span>  '+
     '<span class="rk">flags </span><span class="rv">'+d.f+'</span>  '+
-    (d.ok?'<span class="ok">✓ COMPLIANT</span>':'<span class="bad">✕ '+ (d.note||'VIOLATION').toUpperCase()+'</span>');
-  line.style.borderBottom='1px solid var(--line)';line.style.padding='6px 0';
-  ro.prepend(line);
-  while(ro.children.length>4)ro.removeChild(ro.lastChild);
-  fl.textContent='tracks: '+ (5+ (fi%4));
+    (d.ok?'<span class="ok">✓ COMPLIANT</span>':'<span class="bad">✕ '+(d.note||'VIOLATION').toUpperCase()+'</span>')+'</div>';
+  return line;
 }
-pushTrack();setInterval(pushTrack,2200);
+function pushTrack(animate){
+  const d=feed[fi%feed.length];fi++;
+  ro.prepend(makeTrack(d,animate));
+  while(ro.children.length>MAX_ROWS)ro.removeChild(ro.lastChild);
+  fl.textContent='tracks: '+(5+(fi%4));
+}
+/* pre-fill all rows so the panel renders at its final size immediately */
+for(let i=0;i<MAX_ROWS;i++)pushTrack(false);
+setInterval(()=>pushTrack(true),2200);
 </script>
 </body>
 </html>
